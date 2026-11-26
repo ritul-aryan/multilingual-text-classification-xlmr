@@ -91,5 +91,5 @@ jupyter notebook Project_11_Multilingual_Text_Classification.ipynb
 
 ## Contributors (Group 2 — Project 11)
 
-- **Ritul Aryan** (`2401201130`)
-- **[Partner Name]** (`[Partner Roll No.]`)
+- **Ritul Aryan** (`2401201130`) — End-to-End Development (Data Pipeline, Baseline & XLM-RoBERTa Fine-Tuning, Evaluation & Gradio UI)
+- **Shivam Showkeen** (`2401201129`) — Project Presentation
